@@ -1,12 +1,31 @@
-# React + Vite
+# 🎮 Tic Tac Toe React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Tic Tac Toe game built with **React.js** and **Tailwind CSS v4**. The app allows two players to input their names, tracks scores across rounds, includes a polished UI with animations, and lets players choose who starts the next game.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🔢 **Two-player mode** with custom name input
+- 🔄 **Restart button** that asks who plays first
+- 🧠 **Win detection**, draw detection & highlight on win
+- 📊 **Scoreboard** with automatic tracking
+- 🧼 **Clear and minimal design** using Tailwind CSS
+- 📱 **Fully responsive** layout for all devices
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+```bash
+git clone https://github.com/rajneesh1002/tic-tac-toe-react.git
+cd tic-tac-toe-react
+npm install
+npm run dev
